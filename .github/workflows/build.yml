@@ -1,0 +1,22 @@
+name: Build Cinema HD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare project
+        run: |
+          mkdir -p output
+          cp index.html output/index.html
+
+      - name: Upload project
+        uses: actions/upload-artifact@v4
+        with:
+          name: CinemaHD
+          path: output/index.html
