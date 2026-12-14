@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10131d">
+<title>Cinema HD</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">🎬 <span>Cinema HD</span></div>
+  <p>مكتبتك للأفلام — شاهد المحتوى المتاح قانونياً</p>
+</header>
+<main>
+  <section class="notice">هذه نسخة تجريبية. لا يوجد دفع إلكتروني أو اشتراك مفعّل، ولا نستضيف الأفلام على خوادمنا.</section>
+  <div class="tools">
+    <input id="search" type="search" placeholder="ابحث عن فيلم..." aria-label="ابحث عن فيلم">
+    <select id="category" aria-label="التصنيف">
+      <option value="all">كل الأفلام</option><option value="foreign">أجنبي</option><option value="arabic">عربي</option>
+    </select>
+  </div>
+  <h2>أفلام متاحة مجاناً</h2>
+  <div id="movies" class="grid"></div>
+  <section class="subscription">
+    <h2>الاشتراك الشهري</h2>
+    <p class="price">30 دينار ليبي / شهرياً</p>
+    <p>الدفع غير متصل حالياً. لا ترسل أموالاً إلى أي جهة من خلال هذه النسخة التجريبية.</p>
+  </section>
+</main>
+<footer>© Cinema HD — نسخة تجريبية</footer>
+<script src="app.js"></script>
+</body>
+</html>
